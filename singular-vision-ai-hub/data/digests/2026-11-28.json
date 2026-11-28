@@ -1,8 +1,35 @@
 {
   "date": "2026-11-28",
-  "generatedAt": "2026-11-28T12:55:09.139Z",
-  "headline": "Nothing today cleared the bar. That is a legitimate result — no busywork.",
-  "items": [],
+  "generatedAt": "2026-11-28T20:53:10.258Z",
+  "headline": "1 story worth your time — mostly automate your ops. Start with: Anthropic denies that Claude is ‘trained to sabotage work’",
+  "items": [
+    {
+      "id": "7441c59b5063",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "whyItMatters": "This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
+      "actions": [
+        "Draft answers for your ten most common customer questions and test the quality on those."
+      ],
+      "category": "automation",
+      "tags": [
+        "support"
+      ],
+      "score": 27,
+      "breakdown": {
+        "relevance": 16,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 18,
+        "sourceWeight": 1
+      },
+      "enriched": false
+    }
+  ],
   "sources": [
     {
       "sourceId": "techcrunch-ai",
@@ -74,10 +101,10 @@
   ],
   "stats": {
     "fetched": 2524,
-    "onTopic": 3,
-    "deduped": 3,
-    "scored": 0,
-    "published": 0,
+    "onTopic": 4,
+    "deduped": 4,
+    "scored": 1,
+    "published": 1,
     "enriched": false
   }
 }
