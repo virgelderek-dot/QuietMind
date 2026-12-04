@@ -1,8 +1,41 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T05:08:58.049Z",
-  "headline": "17 stories worth your time — mostly automate your ops. Start with: n8n vs. Power Automate: Which is best? [2026]",
+  "generatedAt": "2026-12-04T21:27:53.716Z",
+  "headline": "13 stories worth your time — mostly automate your ops. Start with: Meta Muse automation: How to use the Zapier Muse integration (Muse Spark 1.3, Muse Wonder 1.0, and more)",
   "items": [
+    {
+      "id": "4173c6781015",
+      "title": "Meta Muse automation: How to use the Zapier Muse integration (Muse Spark 1.3, Muse Wonder 1.0, and more)",
+      "url": "https://zapier.com/blog/automate-muse",
+      "sourceId": "zapier-blog",
+      "sourceName": "Zapier Blog",
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "summary": "The concept of \"less is more\" doesn't seem to have made it to Silicon Valley. Every time I blink, it seems like there's yet another AI agent available on the market.",
+      "whyItMatters": "This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
+      "actions": [
+        "Pick the single most repetitive task in your week and see whether this covers it end to end.",
+        "Confirm it connects to the tools you already run; an unconnected tool becomes shelfware.",
+        "Practical walkthrough — read it once and decide, rather than bookmarking it."
+      ],
+      "category": "automation",
+      "tags": [
+        "integration",
+        "automation",
+        "automation stack",
+        "agents",
+        "how-to",
+        "case study"
+      ],
+      "score": 75,
+      "breakdown": {
+        "relevance": 79,
+        "actionability": 37,
+        "noise": 0,
+        "freshness": 12,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
     {
       "id": "c1e146f40d2e",
       "title": "n8n vs. Power Automate: Which is best? [2026]",
@@ -21,213 +54,12 @@
         "automation stack",
         "workflow"
       ],
-      "score": 68,
+      "score": 67,
       "breakdown": {
         "relevance": 94,
         "actionability": 0,
         "noise": 0,
-        "freshness": 11,
-        "sourceWeight": 1.2
-      },
-      "enriched": false
-    },
-    {
-      "id": "4c5b3999b2e7",
-      "title": "Salesforce Empowers Users with Free Personal AI Agent Access",
-      "url": "https://smallbiztrends.com/salesforce-empowers-users-with-free-personal-ai-agent-access",
-      "sourceId": "smallbiztrends",
-      "sourceName": "Small Business Trends",
-      "publishedAt": "2026-12-03T12:49:00.000Z",
-      "summary": "Salesforce is giving eligible users free access to personal AI agents, helping small businesses automate tasks while managing security and potential enterprise-agent costs.",
-      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
-      "actions": [
-        "Check whether the free tier covers your actual volume before paying for the equivalent elsewhere.",
-        "Pick the single most repetitive task in your week and see whether this covers it end to end."
-      ],
-      "category": "automation",
-      "tags": [
-        "agents",
-        "small business",
-        "automation",
-        "free"
-      ],
-      "score": 68,
-      "breakdown": {
-        "relevance": 71,
-        "actionability": 21,
-        "noise": 0,
-        "freshness": 12,
-        "sourceWeight": 1.2
-      },
-      "enriched": false
-    },
-    {
-      "id": "d9d77d7d20d9",
-      "title": "Salesforce Launches ChatGPTforce: Redefining CRM with AI Innovation",
-      "url": "https://smallbiztrends.com/salesforce-launches-chatgptforce-redefining-crm-with-ai-innovation",
-      "sourceId": "smallbiztrends",
-      "sourceName": "Small Business Trends",
-      "publishedAt": "2026-12-03T09:52:00.000Z",
-      "summary": "Discover how Salesforce’s ChatGPTforce integrates AI into CRM to personalize customer interactions, automate tasks, analyze data, and support small-business growth.",
-      "whyItMatters": "This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
-      "actions": [
-        "Pick the single most repetitive task in your week and see whether this covers it end to end.",
-        "Confirm it connects to the tools you already run; an unconnected tool becomes shelfware."
-      ],
-      "category": "automation",
-      "tags": [
-        "crm",
-        "integration",
-        "automation",
-        "launch"
-      ],
-      "score": 64,
-      "breakdown": {
-        "relevance": 63,
-        "actionability": 18,
-        "noise": 0,
-        "freshness": 12,
-        "sourceWeight": 1.2
-      },
-      "enriched": false
-    },
-    {
-      "id": "5c6da4fad718",
-      "title": "Anthropic Launches Sonnet 5.5, 30% Faster and Cheaper to Run",
-      "url": "https://smallbiztrends.com/anthropic-launches-sonnet-5-5-30-faster-and-cheaper-to-run",
-      "sourceId": "smallbiztrends",
-      "sourceName": "Small Business Trends",
-      "publishedAt": "2026-12-02T19:38:56.000Z",
-      "summary": "Anthropic says Claude Sonnet 5.5 is over 30% faster and can cost up to 30% less per task. Learn how small businesses can test its features, pricing and risks.",
-      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. This moves your cost base. Even small per-seat changes compound when you are paying out of revenue rather than a budget line.",
-      "actions": [
-        "Compare against what you currently pay for the same job and reprice if the gap is material."
-      ],
-      "category": "pricing",
-      "tags": [
-        "price cut",
-        "small business",
-        "pricing",
-        "launch"
-      ],
-      "score": 64,
-      "breakdown": {
-        "relevance": 68,
-        "actionability": 18,
-        "noise": 0,
-        "freshness": 8,
-        "sourceWeight": 1.2
-      },
-      "enriched": false
-    },
-    {
-      "id": "09e1a765d47a",
-      "title": "Slack Enhances Collaboration with New AI Tools and Salesforce Integration",
-      "url": "https://smallbiztrends.com/slack-enhances-collaboration-with-new-ai-tools-and-salesforce-integration",
-      "sourceId": "smallbiztrends",
-      "sourceName": "Small Business Trends",
-      "publishedAt": "2026-12-03T14:39:00.000Z",
-      "summary": "Slack’s new AI tools, Salesforce integration, and code collaboration features help small businesses streamline workflows, resolve customer issues faster, and boost team productivity.",
-      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
-      "actions": [
-        "Pick the single most repetitive task in your week and see whether this covers it end to end.",
-        "Confirm it connects to the tools you already run; an unconnected tool becomes shelfware."
-      ],
-      "category": "automation",
-      "tags": [
-        "integration",
-        "small business",
-        "workflow"
-      ],
-      "score": 58,
-      "breakdown": {
-        "relevance": 66,
-        "actionability": 0,
-        "noise": 0,
-        "freshness": 13,
-        "sourceWeight": 1.2
-      },
-      "enriched": false
-    },
-    {
-      "id": "a5b12a2535d7",
-      "title": "How a GTM engineer at Proof runs inbound sales replies without opening the Zapier editor",
-      "url": "https://zapier.com/blog/proof-next-gen-zaps",
-      "sourceId": "zapier-blog",
-      "sourceName": "Zapier Blog",
-      "publishedAt": "2026-12-02T14:00:00.000Z",
-      "summary": "Drew Sadik is a GTM Engineer at Proof, the online notarization company for financial institutions that's now pushing into digital identity and agentic commerce.",
-      "whyItMatters": "This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
-      "actions": [
-        "Pick the single most repetitive task in your week and see whether this covers it end to end."
-      ],
-      "category": "automation",
-      "tags": [
-        "automation stack",
-        "automation",
-        "workflow",
-        "agents"
-      ],
-      "score": 55,
-      "breakdown": {
-        "relevance": 65,
-        "actionability": 0,
-        "noise": 0,
         "freshness": 7,
-        "sourceWeight": 1.2
-      },
-      "enriched": false
-    },
-    {
-      "id": "ef80e5d2a392",
-      "title": "OpenAI and Salesforce Expand Partnership to Bring AI Workflows to ChatGPT and Slack",
-      "url": "https://smallbiztrends.com/openai-and-salesforce-expand-partnership-to-bring-ai-workflows-to-chatgpt-and-slack",
-      "sourceId": "smallbiztrends",
-      "sourceName": "Small Business Trends",
-      "publishedAt": "2026-12-03T09:40:00.000Z",
-      "summary": "OpenAI and Salesforce are bringing AI workflows to ChatGPT and Slack, helping small businesses use customer data for sales, marketing and quotes—with human review and admin controls.",
-      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
-      "actions": [
-        "Pick the single most repetitive task in your week and see whether this covers it end to end."
-      ],
-      "category": "automation",
-      "tags": [
-        "workflow",
-        "small business"
-      ],
-      "score": 53,
-      "breakdown": {
-        "relevance": 58,
-        "actionability": 0,
-        "noise": 0,
-        "freshness": 11,
-        "sourceWeight": 1.2
-      },
-      "enriched": false
-    },
-    {
-      "id": "6b77452d60c6",
-      "title": "Visa Boosts Fraud Prevention by 60% as Holiday Shopping Surges",
-      "url": "https://smallbiztrends.com/visa-boosts-fraud-prevention-by-60-as-holiday-shopping-surges",
-      "sourceId": "smallbiztrends",
-      "sourceName": "Small Business Trends",
-      "publishedAt": "2026-12-03T09:50:00.000Z",
-      "summary": "Visa blocked 60% more fraudulent transactions as holiday shopping surged. Learn how its AI-powered defenses help protect small businesses from evolving scams.",
-      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. An obligation, not an opportunity. Small businesses get caught out here because nobody is watching the rules full time.",
-      "actions": [
-        "Brief anyone who can authorise a payment or a password reset on your behalf."
-      ],
-      "category": "rules",
-      "tags": [
-        "fraud risk",
-        "small business"
-      ],
-      "score": 52,
-      "breakdown": {
-        "relevance": 55,
-        "actionability": 0,
-        "noise": 0,
-        "freshness": 12,
         "sourceWeight": 1.2
       },
       "enriched": false
@@ -251,41 +83,121 @@
         "automation",
         "how-to"
       ],
-      "score": 49,
+      "score": 46,
       "breakdown": {
         "relevance": 37,
         "actionability": 14,
         "noise": 0,
-        "freshness": 13,
+        "freshness": 9,
         "sourceWeight": 1.15
       },
       "enriched": false
     },
     {
-      "id": "36a210309c4f",
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "publishedAt": "2026-12-02T16:00:00.000Z",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-      "whyItMatters": "An obligation, not an opportunity. Small businesses get caught out here because nobody is watching the rules full time.",
+      "id": "3acae8b22898",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "publishedAt": "2026-12-04T13:57:34.000Z",
+      "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November.",
+      "whyItMatters": "This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
       "actions": [
-        "Use it to increase output on a channel that already converts — not to open a new one.",
-        "Review anything you have already published that this would now cover."
+        "Pick the single most repetitive task in your week and see whether this covers it end to end."
       ],
-      "category": "rules",
+      "category": "automation",
       "tags": [
-        "social",
-        "disclosure"
+        "automation"
       ],
       "score": 42,
       "breakdown": {
-        "relevance": 53,
+        "relevance": 42,
         "actionability": 0,
         "noise": 0,
-        "freshness": 8,
-        "sourceWeight": 1
+        "freshness": 15,
+        "sourceWeight": 1.05
+      },
+      "enriched": false
+    },
+    {
+      "id": "9d2088865661",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "sourceId": "openai-blog",
+      "sourceName": "OpenAI",
+      "publishedAt": "2026-12-04T16:00:00.000Z",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "whyItMatters": "This moves your cost base. Even small per-seat changes compound when you are paying out of revenue rather than a budget line.",
+      "actions": [
+        "Compare against what you currently pay for the same job and reprice if the gap is material.",
+        "Practical walkthrough — read it once and decide, rather than bookmarking it."
+      ],
+      "category": "pricing",
+      "tags": [
+        "service business",
+        "pricing",
+        "how-to"
+      ],
+      "score": 42,
+      "breakdown": {
+        "relevance": 22,
+        "actionability": 14,
+        "noise": 0,
+        "freshness": 16,
+        "sourceWeight": 1.15
+      },
+      "enriched": false
+    },
+    {
+      "id": "9f9e551189d9",
+      "title": "TurboTax Introduces AI-Driven Tax Solutions for Increased Savings and Confidence",
+      "url": "https://smallbiztrends.com/turbotax-introduces-ai-driven-tax-solutions-for-increased-savings-and-confidence",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-04T14:58:00.000Z",
+      "summary": "TurboTax’s 2026 updates combine AI-powered deduction finding, expert tax support, transparent pricing, and expanded in-person services to help filers save and file with confidence.",
+      "whyItMatters": "This moves your cost base. Even small per-seat changes compound when you are paying out of revenue rather than a budget line.",
+      "actions": [
+        "Compare against what you currently pay for the same job and reprice if the gap is material."
+      ],
+      "category": "pricing",
+      "tags": [
+        "pricing",
+        "launch"
+      ],
+      "score": 39,
+      "breakdown": {
+        "relevance": 12,
+        "actionability": 18,
+        "noise": 0,
+        "freshness": 15,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
+    {
+      "id": "891c28416f38",
+      "title": "IBM Calls for Urgent Shift to Post-Quantum Cryptography to Counter Threats",
+      "url": "https://smallbiztrends.com/ibm-calls-for-urgent-shift-to-post-quantum-cryptography-to-counter-threats",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-04T12:08:00.000Z",
+      "summary": "IBM urges small businesses to adopt post-quantum cryptography now, warning of quantum and AI-driven cyber threats and highlighting tools to assess risks and strengthen defenses.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Background reading — no action needed today, but worth knowing."
+      ],
+      "category": "strategy",
+      "tags": [
+        "small business"
+      ],
+      "score": 34,
+      "breakdown": {
+        "relevance": 24,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 15,
+        "sourceWeight": 1.2
       },
       "enriched": false
     },
@@ -305,12 +217,12 @@
       "tags": [
         "social"
       ],
-      "score": 35,
+      "score": 32,
       "breakdown": {
         "relevance": 31,
         "actionability": 0,
         "noise": 0,
-        "freshness": 14,
+        "freshness": 9,
         "sourceWeight": 1.05
       },
       "enriched": false
@@ -331,12 +243,12 @@
       "tags": [
         "agents"
       ],
-      "score": 33,
+      "score": 31,
       "breakdown": {
         "relevance": 31,
         "actionability": 0,
         "noise": 0,
-        "freshness": 13,
+        "freshness": 9,
         "sourceWeight": 1
       },
       "enriched": false
@@ -357,39 +269,12 @@
       "tags": [
         "ads"
       ],
-      "score": 31,
+      "score": 28,
       "breakdown": {
         "relevance": 26,
         "actionability": 0,
         "noise": 0,
-        "freshness": 15,
-        "sourceWeight": 1
-      },
-      "enriched": false
-    },
-    {
-      "id": "bf55831474d7",
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "publishedAt": "2026-12-02T14:35:00.000Z",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-      "whyItMatters": "A tool you could evaluate without a procurement process — the question is whether it removes a task you currently do by hand.",
-      "actions": [
-        "Skim it, then decide in one minute whether it changes anything you do this week."
-      ],
-      "category": "tools",
-      "tags": [
-        "app",
-        "launch"
-      ],
-      "score": 27,
-      "breakdown": {
-        "relevance": 9,
-        "actionability": 18,
-        "noise": 0,
-        "freshness": 7,
+        "freshness": 11,
         "sourceWeight": 1
       },
       "enriched": false
@@ -410,66 +295,65 @@
       "tags": [
         "launch"
       ],
-      "score": 27,
+      "score": 24,
       "breakdown": {
         "relevance": 0,
         "actionability": 18,
         "noise": 0,
-        "freshness": 14,
+        "freshness": 10,
         "sourceWeight": 1.1
       },
       "enriched": false
     },
     {
-      "id": "79ba6ee54a20",
-      "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
-      "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge AI",
-      "publishedAt": "2026-12-03T15:16:24.000Z",
-      "summary": "Bitcoin prices sank to a two-year low after Amazon, Anthropic, Apple, Google, OpenAI, Microsoft, Cloudflare, and Oracle announced support of government guidance to migrate to post-quantum cryptography systems amid undisclosed AI security risks.",
-      "whyItMatters": "This moves your cost base. Even small per-seat changes compound when you are paying out of revenue rather than a budget line.",
+      "id": "98c7806f258d",
+      "title": "You can hand AI the work. You can't hand it the blame.",
+      "url": "https://zapier.com/blog/ai-accountability",
+      "sourceId": "zapier-blog",
+      "sourceName": "Zapier Blog",
+      "publishedAt": "2026-12-04T05:00:00.000Z",
+      "summary": "I once invited a sales prospect's entire team over to my house to look at my leftovers. I was asleep at the time. Early in the days of AI agents, I built one for a client demo.",
+      "whyItMatters": "This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
       "actions": [
-        "Compare against what you currently pay for the same job and reprice if the gap is material."
+        "Skim it, then decide in one minute whether it changes anything you do this week."
       ],
-      "category": "pricing",
+      "category": "automation",
       "tags": [
-        "pricing"
+        "agents"
       ],
-      "score": 26,
+      "score": 23,
       "breakdown": {
-        "relevance": 31,
+        "relevance": 12,
         "actionability": 0,
-        "noise": -14,
-        "freshness": 13,
-        "sourceWeight": 1.05
+        "noise": 0,
+        "freshness": 12,
+        "sourceWeight": 1.2
       },
       "enriched": false
     },
     {
-      "id": "d56b770f5c7f",
-      "title": "The head of Zocdoc is preparing for a world without websites",
-      "url": "https://www.theverge.com/podcast/1047236/zocdoc-ceo-oliver-kharraz-healthcare-ai-agents-doctors-medical-web-apps",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge AI",
-      "publishedAt": "2026-12-03T15:00:00.000Z",
-      "summary": "Today, I’m talking with Dr. Oliver Kharraz, CEO of Zocdoc, the app that lets you book healthcare appointments. I last talked to Oliver a little over a year ago, and he told me back then he wasn’t worried about AI agents disrupting Zocdoc by booking directly…",
+      "id": "0acf9cc3b8f6",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "publishedAt": "2026-12-04T13:00:00.000Z",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
       "whyItMatters": "This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
       "actions": [
-        "Worth an hour to set up if you are still coordinating bookings by email."
+        "Skim it, then decide in one minute whether it changes anything you do this week."
       ],
       "category": "automation",
       "tags": [
-        "agents",
-        "scheduling"
+        "agents"
       ],
       "score": 22,
       "breakdown": {
-        "relevance": 24,
+        "relevance": 12,
         "actionability": 0,
-        "noise": -12,
-        "freshness": 13,
-        "sourceWeight": 1.05
+        "noise": 0,
+        "freshness": 15,
+        "sourceWeight": 1
       },
       "enriched": false
     }
@@ -504,7 +388,7 @@
       "sourceId": "openai-blog",
       "sourceName": "OpenAI",
       "ok": true,
-      "itemCount": 1444
+      "itemCount": 1445
     },
     {
       "sourceId": "google-ai-blog",
@@ -516,7 +400,7 @@
       "sourceId": "huggingface-blog",
       "sourceName": "Hugging Face",
       "ok": true,
-      "itemCount": 927
+      "itemCount": 928
     },
     {
       "sourceId": "zapier-blog",
@@ -544,11 +428,11 @@
     }
   ],
   "stats": {
-    "fetched": 2546,
-    "onTopic": 38,
-    "deduped": 38,
-    "scored": 17,
-    "published": 17,
+    "fetched": 2548,
+    "onTopic": 31,
+    "deduped": 31,
+    "scored": 13,
+    "published": 13,
     "enriched": false
   }
 }
