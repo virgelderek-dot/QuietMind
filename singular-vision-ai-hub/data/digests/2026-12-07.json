@@ -1,0 +1,330 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T15:07:10.829Z",
+  "headline": "9 stories worth your time — mostly strategy & trends. Start with: Twilio Unveils New AI-Powered Solutions for Enhanced Customer Engagement",
+  "items": [
+    {
+      "id": "f719ea398c76",
+      "title": "Twilio Unveils New AI-Powered Solutions for Enhanced Customer Engagement",
+      "url": "https://smallbiztrends.com/twilio-unveils-new-ai-powered-solutions-for-enhanced-customer-engagement",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-07T11:49:00.000Z",
+      "summary": "Twilio’s AI-powered messaging, voice, and email tools help small businesses personalize customer engagement, automate support, and connect globally while managing costs and data privacy.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Pick the single most repetitive task in your week and see whether this covers it end to end.",
+        "Check what customer data you are currently passing to AI tools, and under what terms."
+      ],
+      "category": "strategy",
+      "tags": [
+        "small business",
+        "automation",
+        "privacy",
+        "launch"
+      ],
+      "score": 61,
+      "breakdown": {
+        "relevance": 52,
+        "actionability": 18,
+        "noise": 0,
+        "freshness": 17,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
+    {
+      "id": "d524157263e3",
+      "title": "AI Agent Cuts Policy Lookup Time for Managers from 30 Minutes to 2 Minutes",
+      "url": "https://smallbiztrends.com/ai-agent-cuts-policy-lookup-time-for-managers-from-30-minutes-to-2-minutes",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-07T10:56:00.000Z",
+      "summary": "The Mall Group’s AI agent cuts policy lookup time from 30 minutes to 2, freeing 10,000 management hours annually and offering lessons for small businesses.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
+      "actions": [
+        "Skim it, then decide in one minute whether it changes anything you do this week."
+      ],
+      "category": "automation",
+      "tags": [
+        "agents",
+        "small business"
+      ],
+      "score": 54,
+      "breakdown": {
+        "relevance": 55,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 16,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
+    {
+      "id": "de9e873ad996",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "publishedAt": "2026-12-06T19:11:59.000Z",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store.",
+      "whyItMatters": "This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
+      "actions": [
+        "Draft answers for your ten most common customer questions and test the quality on those.",
+        "Confirm it connects to the tools you already run; an unconnected tool becomes shelfware."
+      ],
+      "category": "automation",
+      "tags": [
+        "agents",
+        "integration",
+        "support"
+      ],
+      "score": 49,
+      "breakdown": {
+        "relevance": 58,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 11,
+        "sourceWeight": 1.05
+      },
+      "enriched": false
+    },
+    {
+      "id": "4cb12d67c487",
+      "title": "Amazon Launches $100M Initiative to Accelerate Sustainable Research",
+      "url": "https://smallbiztrends.com/amazon-launches-100m-initiative-to-accelerate-sustainable-research",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-07T13:13:00.000Z",
+      "summary": "Amazon commits up to $100 million to Discovery Labs, using AI and robotics to speed sustainable material research and potentially expand access to advanced tools for small businesses.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Background reading — no action needed today, but worth knowing."
+      ],
+      "category": "strategy",
+      "tags": [
+        "small business",
+        "launch"
+      ],
+      "score": 47,
+      "breakdown": {
+        "relevance": 24,
+        "actionability": 18,
+        "noise": 0,
+        "freshness": 17,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
+    {
+      "id": "c74f73f3e275",
+      "title": "Microsoft’s Work IQ Empowers Airports with AI-Driven Insights and Efficiency",
+      "url": "https://smallbiztrends.com/microsofts-work-iq-empowers-airports-with-ai-driven-insights-and-efficiency",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-07T10:52:00.000Z",
+      "summary": "Discover how Microsoft Work IQ and Copilot help airports streamline workflows, forecast needs, and make smarter decisions—with lessons small businesses can apply.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Pick the single most repetitive task in your week and see whether this covers it end to end."
+      ],
+      "category": "strategy",
+      "tags": [
+        "small business",
+        "workflow"
+      ],
+      "score": 44,
+      "breakdown": {
+        "relevance": 37,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 16,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
+    {
+      "id": "7a276583ac01",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "publishedAt": "2026-12-05T18:51:03.000Z",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "whyItMatters": "Distribution work. Judge it by whether it gets you in front of more of the right people for the same effort.",
+      "actions": [
+        "Compare against what you currently pay for the same job and reprice if the gap is material.",
+        "Use it to increase output on a channel that already converts — not to open a new one."
+      ],
+      "category": "marketing",
+      "tags": [
+        "social",
+        "pricing"
+      ],
+      "score": 40,
+      "breakdown": {
+        "relevance": 50,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 6,
+        "sourceWeight": 1
+      },
+      "enriched": false
+    },
+    {
+      "id": "ea72d07993a6",
+      "title": "Anthropic commits 5% of its shares to public benefit fund",
+      "url": "https://smallbiztrends.com/anthropic-commits-5-of-its-shares-to-public-benefit-fund",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-07T14:25:00.000Z",
+      "summary": "Anthropic will commit 5% of its shares to a public-benefit fund, with potential future increases. Learn what the move could mean for workers and small businesses.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Background reading — no action needed today, but worth knowing."
+      ],
+      "category": "strategy",
+      "tags": [
+        "small business"
+      ],
+      "score": 37,
+      "breakdown": {
+        "relevance": 24,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 18,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
+    {
+      "id": "59c6f2f7c7df",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "publishedAt": "2026-12-06T16:21:15.000Z",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools.",
+      "whyItMatters": "Distribution work. Judge it by whether it gets you in front of more of the right people for the same effort.",
+      "actions": [
+        "Use it to increase output on a channel that already converts — not to open a new one."
+      ],
+      "category": "marketing",
+      "tags": [
+        "social"
+      ],
+      "score": 33,
+      "breakdown": {
+        "relevance": 31,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 11,
+        "sourceWeight": 1.05
+      },
+      "enriched": false
+    },
+    {
+      "id": "e3517f7503e4",
+      "title": "Applications Open for AWS and NVIDIA’s 2027 Physical AI Fellowship",
+      "url": "https://smallbiztrends.com/applications-open-for-aws-and-nvidias-2027-physical-ai-fellowship",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-07T13:47:00.000Z",
+      "summary": "Applications are open through January 29, 2027, for the AWS, NVIDIA and MassRobotics Physical AI Fellowship, offering robotics startups expert mentorship, software access and up to $200,000 in AWS credits.",
+      "whyItMatters": "This moves your cost base. Even small per-seat changes compound when you are paying out of revenue rather than a budget line.",
+      "actions": [
+        "Re-check your usage against the new limits so a cap does not surprise you mid-month."
+      ],
+      "category": "pricing",
+      "tags": [
+        "limits"
+      ],
+      "score": 27,
+      "breakdown": {
+        "relevance": 11,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 17,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "ok": true,
+      "itemCount": 20
+    },
+    {
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "ok": true,
+      "itemCount": 10
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "sourceName": "VentureBeat AI",
+      "ok": false,
+      "itemCount": 0,
+      "error": "HTTP 429"
+    },
+    {
+      "sourceId": "arstechnica-ai",
+      "sourceName": "Ars Technica AI",
+      "ok": true,
+      "itemCount": 20
+    },
+    {
+      "sourceId": "openai-blog",
+      "sourceName": "OpenAI",
+      "ok": true,
+      "itemCount": 1447
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI",
+      "ok": true,
+      "itemCount": 20
+    },
+    {
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face",
+      "ok": true,
+      "itemCount": 928
+    },
+    {
+      "sourceId": "zapier-blog",
+      "sourceName": "Zapier Blog",
+      "ok": true,
+      "itemCount": 25
+    },
+    {
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "ok": true,
+      "itemCount": 10
+    },
+    {
+      "sourceId": "ben-evans",
+      "sourceName": "Benedict Evans",
+      "ok": true,
+      "itemCount": 20
+    },
+    {
+      "sourceId": "ai-business",
+      "sourceName": "AI Business",
+      "ok": true,
+      "itemCount": 50
+    }
+  ],
+  "stats": {
+    "fetched": 2550,
+    "onTopic": 15,
+    "deduped": 14,
+    "scored": 9,
+    "published": 9,
+    "enriched": false
+  }
+}
