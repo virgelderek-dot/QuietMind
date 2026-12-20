@@ -1,8 +1,61 @@
 {
   "date": "2026-12-20",
-  "generatedAt": "2026-12-20T10:04:01.115Z",
-  "headline": "3 stories worth your time — mostly tools & launches. Start with: ChatGPT’s Skydive voice control is now on Windows",
+  "generatedAt": "2026-12-20T17:43:09.380Z",
+  "headline": "4 stories worth your time — mostly automate your ops. Start with: Ramp will bundle AI coding, finance and workflow tools next year",
   "items": [
+    {
+      "id": "bf5841f5a753",
+      "title": "Ramp will bundle AI coding, finance and workflow tools next year",
+      "url": "https://smallbiztrends.com/ramp-will-bundle-ai-coding-finance-and-workflow-tools-next-year",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-20T16:16:00.000Z",
+      "summary": "Ramp plans to bundle AI coding, finance and workflow tools next year. Learn how small businesses can track AI costs, measure results and manage risks.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
+      "actions": [
+        "Pick the single most repetitive task in your week and see whether this covers it end to end."
+      ],
+      "category": "automation",
+      "tags": [
+        "workflow",
+        "small business"
+      ],
+      "score": 56,
+      "breakdown": {
+        "relevance": 58,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 17,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
+    {
+      "id": "2b5857a05482",
+      "title": "AI Agent Use Surges at Work, but Frontier Firms Pull Further Ahead",
+      "url": "https://smallbiztrends.com/ai-agent-use-surges-at-work-but-frontier-firms-pull-further-ahead",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-20T13:14:00.000Z",
+      "summary": "OpenAI reports that AI agents are spreading across businesses, widening the gap between heavy users and the rest. Learn how small firms can test agents safely on routine tasks.",
+      "whyItMatters": "This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
+      "actions": [
+        "Skim it, then decide in one minute whether it changes anything you do this week."
+      ],
+      "category": "automation",
+      "tags": [
+        "agents"
+      ],
+      "score": 40,
+      "breakdown": {
+        "relevance": 31,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 16,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
     {
       "id": "2fe628f83eba",
       "title": "ChatGPT’s Skydive voice control is now on Windows",
@@ -21,12 +74,12 @@
         "availability",
         "launch"
       ],
-      "score": 33,
+      "score": 32,
       "breakdown": {
         "relevance": 23,
         "actionability": 11,
         "noise": 0,
-        "freshness": 8,
+        "freshness": 7,
         "sourceWeight": 1.05
       },
       "enriched": false
@@ -49,39 +102,13 @@
         "launch",
         "free"
       ],
-      "score": 32,
+      "score": 31,
       "breakdown": {
         "relevance": 9,
         "actionability": 26,
         "noise": 0,
-        "freshness": 8,
-        "sourceWeight": 1
-      },
-      "enriched": false
-    },
-    {
-      "id": "6bce76f2428a",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "sourceId": "google-ai-blog",
-      "sourceName": "Google AI",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "whyItMatters": "This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
-      "actions": [
-        "Skim it, then decide in one minute whether it changes anything you do this week."
-      ],
-      "category": "automation",
-      "tags": [
-        "agents"
-      ],
-      "score": 23,
-      "breakdown": {
-        "relevance": 19,
-        "actionability": 0,
-        "noise": 0,
         "freshness": 7,
-        "sourceWeight": 1.1
+        "sourceWeight": 1
       },
       "enriched": false
     }
@@ -159,8 +186,8 @@
     "fetched": 1756,
     "onTopic": 15,
     "deduped": 15,
-    "scored": 3,
-    "published": 3,
+    "scored": 4,
+    "published": 4,
     "enriched": false
   }
 }
