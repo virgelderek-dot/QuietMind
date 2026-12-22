@@ -1,7 +1,7 @@
 {
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T11:27:33.960Z",
-  "headline": "14 stories worth your time — mostly automate your ops. Start with: Gemini automation: How to use the Zapier Gemini integration (Gemini 3.8 Flash, Gemini Enterprise, and more)",
+  "generatedAt": "2026-12-22T19:53:43.591Z",
+  "headline": "18 stories worth your time — mostly automate your ops. Start with: Gemini automation: How to use the Zapier Gemini integration (Gemini 3.8 Flash, Gemini Enterprise, and more)",
   "items": [
     {
       "id": "24f8aca2215a",
@@ -30,7 +30,7 @@
         "relevance": 82,
         "actionability": 37,
         "noise": 0,
-        "freshness": 9,
+        "freshness": 7,
         "sourceWeight": 1.2
       },
       "enriched": false
@@ -55,12 +55,12 @@
         "workflow",
         "how-to"
       ],
-      "score": 72,
+      "score": 71,
       "breakdown": {
         "relevance": 94,
         "actionability": 14,
         "noise": 0,
-        "freshness": 9,
+        "freshness": 7,
         "sourceWeight": 1.2
       },
       "enriched": false
@@ -85,12 +85,12 @@
         "social",
         "ads"
       ],
-      "score": 59,
+      "score": 58,
       "breakdown": {
         "relevance": 72,
         "actionability": 0,
         "noise": 0,
-        "freshness": 9,
+        "freshness": 7,
         "sourceWeight": 1.2
       },
       "enriched": false
@@ -113,12 +113,12 @@
         "agents",
         "launch"
       ],
-      "score": 56,
+      "score": 55,
       "breakdown": {
         "relevance": 68,
         "actionability": 11,
         "noise": 0,
-        "freshness": 12,
+        "freshness": 10,
         "sourceWeight": 1
       },
       "enriched": false
@@ -147,7 +147,89 @@
         "relevance": 15,
         "actionability": 37,
         "noise": 0,
-        "freshness": 9,
+        "freshness": 7,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
+    {
+      "id": "c1c5ca994b17",
+      "title": "Anthropic launches Opus 5.6 and Sonnet 5.6 with new safeguards",
+      "url": "https://smallbiztrends.com/anthropic-launches-opus-5-6-and-sonnet-5-6-with-new-safeguards",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-22T17:23:00.000Z",
+      "summary": "Anthropic’s Claude Opus 5.6 and Sonnet 5.6 add stronger document, coding and design capabilities, with new safeguards and costs small businesses should weigh.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Background reading — no action needed today, but worth knowing."
+      ],
+      "category": "strategy",
+      "tags": [
+        "small business",
+        "launch"
+      ],
+      "score": 47,
+      "breakdown": {
+        "relevance": 24,
+        "actionability": 18,
+        "noise": 0,
+        "freshness": 17,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
+    {
+      "id": "3c3a69c23a1d",
+      "title": "OpenAI Unveils Cyber Model That Finds Exploits and Patches Software",
+      "url": "https://smallbiztrends.com/openai-unveils-cyber-model-that-finds-exploits-and-patches-software",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-22T15:12:00.000Z",
+      "summary": "OpenAI’s GPT‑6.2 Cyber can analyze firmware and compiled software to find vulnerabilities and test patches. Learn what its limited rollout and dual-use risks mean for small businesses.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Background reading — no action needed today, but worth knowing."
+      ],
+      "category": "strategy",
+      "tags": [
+        "small business",
+        "launch"
+      ],
+      "score": 47,
+      "breakdown": {
+        "relevance": 24,
+        "actionability": 18,
+        "noise": 0,
+        "freshness": 16,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
+    {
+      "id": "3b6b3f76a6d3",
+      "title": "Canva Activates New AI Evaluation Library to Enhance Design Processes",
+      "url": "https://smallbiztrends.com/canva-activates-new-ai-evaluation-library-to-enhance-design-processes",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-22T15:10:00.000Z",
+      "summary": "Canva’s Devloop Evals automates AI model evaluations across design and content workflows, helping small businesses improve speed, consistency, and collaboration while managing costs and human oversight.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
+      "actions": [
+        "Pick the single most repetitive task in your week and see whether this covers it end to end."
+      ],
+      "category": "automation",
+      "tags": [
+        "small business",
+        "automation",
+        "workflow"
+      ],
+      "score": 47,
+      "breakdown": {
+        "relevance": 53,
+        "actionability": 0,
+        "noise": -14,
+        "freshness": 16,
         "sourceWeight": 1.2
       },
       "enriched": false
@@ -169,12 +251,12 @@
         "agents",
         "shipped"
       ],
-      "score": 44,
+      "score": 43,
       "breakdown": {
         "relevance": 31,
         "actionability": 21,
         "noise": 0,
-        "freshness": 11,
+        "freshness": 9,
         "sourceWeight": 1
       },
       "enriched": false
@@ -196,24 +278,24 @@
         "agents",
         "integration"
       ],
-      "score": 40,
+      "score": 39,
       "breakdown": {
         "relevance": 42,
         "actionability": 0,
         "noise": 0,
-        "freshness": 11,
+        "freshness": 9,
         "sourceWeight": 1.05
       },
       "enriched": false
     },
     {
-      "id": "8b38f911f36e",
-      "title": "Adobe Study Reveals the Hidden Cost of Poor Meeting Preparation",
-      "url": "https://smallbiztrends.com/adobe-study-reveals-the-hidden-cost-of-poor-meeting-preparation",
+      "id": "d3f118c3f18d",
+      "title": "Oracle Joins Forces with U.S. Labor Department to Advance AI Insights",
+      "url": "https://smallbiztrends.com/oracle-joins-forces-with-u-s-labor-department-to-advance-ai-insights",
       "sourceId": "smallbiztrends",
       "sourceName": "Small Business Trends",
-      "publishedAt": "2026-12-21T18:40:51.000Z",
-      "summary": "Adobe's latest study reveals the hidden costs of poor meeting preparation and how small businesses can improve productivity, decision-making and AI use.",
+      "publishedAt": "2026-12-22T15:47:00.000Z",
+      "summary": "Oracle joins the U.S. Department of Labor’s SI Workforce Hub to share AI workforce insights, helping small businesses understand changing skills, jobs, wages, and training needs.",
       "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
       "actions": [
         "Background reading — no action needed today, but worth knowing."
@@ -222,12 +304,65 @@
       "tags": [
         "small business"
       ],
-      "score": 33,
+      "score": 36,
       "breakdown": {
         "relevance": 24,
         "actionability": 0,
         "noise": 0,
-        "freshness": 12,
+        "freshness": 16,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
+    {
+      "id": "6c04f1d75921",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "publishedAt": "2026-12-22T15:45:15.000Z",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
+      "whyItMatters": "This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
+      "actions": [
+        "Worth an hour to set up if you are still coordinating bookings by email."
+      ],
+      "category": "automation",
+      "tags": [
+        "scheduling",
+        "agents"
+      ],
+      "score": 35,
+      "breakdown": {
+        "relevance": 31,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 16,
+        "sourceWeight": 1
+      },
+      "enriched": false
+    },
+    {
+      "id": "2569b8420429",
+      "title": "Intuit Survey Finds Businesses Grow Faster by Combining People and Tech",
+      "url": "https://smallbiztrends.com/intuit-survey-finds-businesses-grow-faster-by-combining-people-and-tech",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-22T14:44:00.000Z",
+      "summary": "Intuit’s 2026 survey finds small businesses that combine employees’ judgment with technology are more likely to report growth, and offers practical guidance for testing AI responsibly.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Background reading — no action needed today, but worth knowing."
+      ],
+      "category": "strategy",
+      "tags": [
+        "small business"
+      ],
+      "score": 35,
+      "breakdown": {
+        "relevance": 24,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 16,
         "sourceWeight": 1.2
       },
       "enriched": false
@@ -248,39 +383,13 @@
       "tags": [
         "playbook"
       ],
-      "score": 31,
+      "score": 30,
       "breakdown": {
         "relevance": 0,
         "actionability": 26,
         "noise": 0,
-        "freshness": 11,
+        "freshness": 9,
         "sourceWeight": 1.1
-      },
-      "enriched": false
-    },
-    {
-      "id": "9fcfb2d53e27",
-      "title": "Google Unveils Fairwind Beacon to Enhance Critical Infrastructure Cybersecurity",
-      "url": "https://smallbiztrends.com/google-unveils-fairwind-beacon-to-enhance-critical-infrastructure-cybersecurity",
-      "sourceId": "smallbiztrends",
-      "sourceName": "Small Business Trends",
-      "publishedAt": "2026-12-21T15:59:00.000Z",
-      "summary": "Google’s Fairwind Beacon expands AI-powered cybersecurity for critical infrastructure, offering advanced threat detection and vulnerability testing while requiring strict eligibility and governance.",
-      "whyItMatters": "Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
-      "actions": [
-        "Background reading — no action needed today, but worth knowing."
-      ],
-      "category": "strategy",
-      "tags": [
-        "launch"
-      ],
-      "score": 27,
-      "breakdown": {
-        "relevance": 0,
-        "actionability": 18,
-        "noise": 0,
-        "freshness": 11,
-        "sourceWeight": 1.2
       },
       "enriched": false
     },
@@ -300,12 +409,12 @@
       "tags": [
         "launch"
       ],
-      "score": 26,
+      "score": 24,
       "breakdown": {
         "relevance": 0,
         "actionability": 18,
         "noise": 0,
-        "freshness": 11,
+        "freshness": 9,
         "sourceWeight": 1.15
       },
       "enriched": false
@@ -326,12 +435,12 @@
       "tags": [
         "privacy"
       ],
-      "score": 25,
+      "score": 23,
       "breakdown": {
         "relevance": 19,
         "actionability": 0,
         "noise": 0,
-        "freshness": 12,
+        "freshness": 10,
         "sourceWeight": 1
       },
       "enriched": false
@@ -352,12 +461,12 @@
       "tags": [
         "agents"
       ],
-      "score": 25,
+      "score": 23,
       "breakdown": {
         "relevance": 19,
         "actionability": 0,
         "noise": 0,
-        "freshness": 12,
+        "freshness": 10,
         "sourceWeight": 1
       },
       "enriched": false
@@ -378,12 +487,12 @@
       "tags": [
         "launch"
       ],
-      "score": 23,
+      "score": 22,
       "breakdown": {
         "relevance": 0,
         "actionability": 18,
         "noise": 0,
-        "freshness": 8,
+        "freshness": 7,
         "sourceWeight": 1.15
       },
       "enriched": false
@@ -419,7 +528,7 @@
       "sourceId": "openai-blog",
       "sourceName": "OpenAI",
       "ok": true,
-      "itemCount": 1487
+      "itemCount": 1490
     },
     {
       "sourceId": "google-ai-blog",
@@ -459,11 +568,11 @@
     }
   ],
   "stats": {
-    "fetched": 1762,
-    "onTopic": 35,
-    "deduped": 35,
-    "scored": 14,
-    "published": 14,
+    "fetched": 1765,
+    "onTopic": 45,
+    "deduped": 45,
+    "scored": 18,
+    "published": 18,
     "enriched": false
   }
 }
