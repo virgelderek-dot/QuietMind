@@ -1,59 +1,32 @@
 {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T11:28:09.254Z",
-  "headline": "5 stories worth your time — mostly automate your ops. Start with: OpenAI Says AI Agents Built a JavaScript Engine in Two Days",
+  "generatedAt": "2026-12-25T19:17:10.369Z",
+  "headline": "4 stories worth your time — mostly strategy & trends. Start with: OpenAI Finds Researchers Understand Only Half of Agents’ Key Decisions",
   "items": [
     {
-      "id": "2209ccadec4a",
-      "title": "OpenAI Says AI Agents Built a JavaScript Engine in Two Days",
-      "url": "https://smallbiztrends.com/openai-says-ai-agents-built-a-javascript-engine-in-two-days",
+      "id": "96066172dba9",
+      "title": "OpenAI Finds Researchers Understand Only Half of Agents’ Key Decisions",
+      "url": "https://smallbiztrends.com/openai-finds-researchers-understand-only-half-of-agents-key-decisions",
       "sourceId": "smallbiztrends",
       "sourceName": "Small Business Trends",
-      "publishedAt": "2026-12-24T17:53:00.000Z",
-      "summary": "OpenAI says AI agents built a JavaScript engine in two days, showcasing software automation’s potential while highlighting costs, security risks and the need for human oversight.",
-      "whyItMatters": "This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "summary": "OpenAI found researchers correctly identified their AI agents’ decisions in just 45% of attempted questions. Learn how small businesses can verify AI outputs and keep humans in control.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
       "actions": [
-        "Pick the single most repetitive task in your week and see whether this covers it end to end."
+        "Background reading — no action needed today, but worth knowing."
       ],
-      "category": "automation",
+      "category": "strategy",
       "tags": [
-        "agents",
-        "automation"
+        "small business",
+        "agents"
       ],
-      "score": 48,
+      "score": 43,
       "breakdown": {
-        "relevance": 47,
+        "relevance": 36,
         "actionability": 0,
         "noise": 0,
-        "freshness": 12,
+        "freshness": 15,
         "sourceWeight": 1.2
-      },
-      "enriched": false
-    },
-    {
-      "id": "52e902b33b11",
-      "title": "Friend’s AI pendant is now $999 per month",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge AI",
-      "publishedAt": "2026-12-23T14:03:21.000Z",
-      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices.",
-      "whyItMatters": "This moves your cost base. Even small per-seat changes compound when you are paying out of revenue rather than a budget line.",
-      "actions": [
-        "Compare against what you currently pay for the same job and reprice if the gap is material."
-      ],
-      "category": "pricing",
-      "tags": [
-        "pricing",
-        "ads"
-      ],
-      "score": 36,
-      "breakdown": {
-        "relevance": 41,
-        "actionability": 0,
-        "noise": 0,
-        "freshness": 6,
-        "sourceWeight": 1.05
       },
       "enriched": false
     },
@@ -73,12 +46,12 @@
       "tags": [
         "agents"
       ],
-      "score": 33,
+      "score": 32,
       "breakdown": {
         "relevance": 31,
         "actionability": 0,
         "noise": 0,
-        "freshness": 13,
+        "freshness": 11,
         "sourceWeight": 1
       },
       "enriched": false
@@ -100,12 +73,12 @@
         "agents",
         "launch"
       ],
-      "score": 28,
+      "score": 27,
       "breakdown": {
         "relevance": 12,
         "actionability": 11,
         "noise": 0,
-        "freshness": 12,
+        "freshness": 10,
         "sourceWeight": 1.05
       },
       "enriched": false
@@ -126,12 +99,12 @@
       "tags": [
         "shipped"
       ],
-      "score": 25,
+      "score": 24,
       "breakdown": {
         "relevance": 0,
         "actionability": 21,
         "noise": 0,
-        "freshness": 11,
+        "freshness": 9,
         "sourceWeight": 1
       },
       "enriched": false
@@ -208,10 +181,10 @@
   ],
   "stats": {
     "fetched": 1767,
-    "onTopic": 14,
-    "deduped": 14,
-    "scored": 5,
-    "published": 5,
+    "onTopic": 9,
+    "deduped": 9,
+    "scored": 4,
+    "published": 4,
     "enriched": false
   }
 }
