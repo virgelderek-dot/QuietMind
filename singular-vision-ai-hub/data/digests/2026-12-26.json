@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T10:55:34.427Z",
-  "headline": "4 stories worth your time — mostly strategy & trends. Start with: AI Shopping Traffic Surges, Forcing Brands to Rethink Product Discovery",
+  "generatedAt": "2026-12-26T18:01:19.735Z",
+  "headline": "2 stories worth your time — mostly strategy & trends. Start with: AI Shopping Traffic Surges, Forcing Brands to Rethink Product Discovery",
   "items": [
     {
       "id": "952b766f8ab9",
@@ -19,12 +19,12 @@
       "tags": [
         "small business"
       ],
-      "score": 36,
+      "score": 34,
       "breakdown": {
         "relevance": 24,
         "actionability": 0,
         "noise": 0,
-        "freshness": 17,
+        "freshness": 15,
         "sourceWeight": 1.2
       },
       "enriched": false
@@ -45,63 +45,10 @@
       "tags": [
         "agents"
       ],
-      "score": 30,
+      "score": 29,
       "breakdown": {
         "relevance": 31,
         "actionability": 0,
-        "noise": 0,
-        "freshness": 8,
-        "sourceWeight": 1
-      },
-      "enriched": false
-    },
-    {
-      "id": "dd87d41dc2fa",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge AI",
-      "publishedAt": "2026-12-24T18:00:00.000Z",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
-      "whyItMatters": "This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
-      "actions": [
-        "Skim it, then decide in one minute whether it changes anything you do this week."
-      ],
-      "category": "automation",
-      "tags": [
-        "agents",
-        "launch"
-      ],
-      "score": 25,
-      "breakdown": {
-        "relevance": 12,
-        "actionability": 11,
-        "noise": 0,
-        "freshness": 7,
-        "sourceWeight": 1.05
-      },
-      "enriched": false
-    },
-    {
-      "id": "030bc2c4c896",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "publishedAt": "2026-12-24T15:00:00.000Z",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "whyItMatters": "Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
-      "actions": [
-        "Background reading — no action needed today, but worth knowing."
-      ],
-      "category": "strategy",
-      "tags": [
-        "shipped"
-      ],
-      "score": 22,
-      "breakdown": {
-        "relevance": 0,
-        "actionability": 21,
         "noise": 0,
         "freshness": 7,
         "sourceWeight": 1
@@ -180,10 +127,10 @@
   ],
   "stats": {
     "fetched": 1767,
-    "onTopic": 8,
-    "deduped": 8,
-    "scored": 4,
-    "published": 4,
+    "onTopic": 3,
+    "deduped": 3,
+    "scored": 2,
+    "published": 2,
     "enriched": false
   }
 }
