@@ -1,37 +1,8 @@
 {
   "date": "2026-12-27",
-  "generatedAt": "2026-12-27T11:05:57.628Z",
-  "headline": "4 stories worth your time — mostly strategy & trends. Start with: OpenAI Launches ChatGPT Marketing Plugin to Connect Campaign Tools and Data",
+  "generatedAt": "2026-12-27T18:27:12.041Z",
+  "headline": "3 stories worth your time — mostly strategy & trends. Start with: Oracle Charts Path to $225 Billion Revenue with Accelerated Growth Strategy",
   "items": [
-    {
-      "id": "22222de9993a",
-      "title": "OpenAI Launches ChatGPT Marketing Plugin to Connect Campaign Tools and Data",
-      "url": "https://smallbiztrends.com/openai-launches-chatgpt-marketing-plugin-to-connect-campaign-tools-and-data",
-      "sourceId": "smallbiztrends",
-      "sourceName": "Small Business Trends",
-      "publishedAt": "2026-12-26T20:14:00.000Z",
-      "summary": "OpenAI’s ChatGPT for Marketing plugin connects campaign tools and company materials to help small businesses research, plan, create and measure campaigns—with setup, permissions and data quality to consider.",
-      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
-      "actions": [
-        "Confirm it connects to the tools you already run; an unconnected tool becomes shelfware."
-      ],
-      "category": "strategy",
-      "tags": [
-        "integration",
-        "ads",
-        "small business",
-        "launch"
-      ],
-      "score": 70,
-      "breakdown": {
-        "relevance": 79,
-        "actionability": 18,
-        "noise": 0,
-        "freshness": 13,
-        "sourceWeight": 1.2
-      },
-      "enriched": false
-    },
     {
       "id": "461ee3215068",
       "title": "Oracle Charts Path to $225 Billion Revenue with Accelerated Growth Strategy",
@@ -49,24 +20,24 @@
         "small business",
         "automation"
       ],
-      "score": 47,
+      "score": 45,
       "breakdown": {
         "relevance": 40,
         "actionability": 0,
         "noise": 0,
-        "freshness": 17,
+        "freshness": 15,
         "sourceWeight": 1.2
       },
       "enriched": false
     },
     {
-      "id": "6e67bea65e7e",
-      "title": "Microsoft Unveils GPT-Ada: A New AI Model for Complex Problem Solving",
-      "url": "https://smallbiztrends.com/microsoft-unveils-gpt-ada-a-new-ai-model-for-complex-problem-solving",
+      "id": "5449a394e688",
+      "title": "OpenAI Gives ChatGPT the Ability to Build Interactive Answers",
+      "url": "https://smallbiztrends.com/openai-gives-chatgpt-the-ability-to-build-interactive-answers",
       "sourceId": "smallbiztrends",
       "sourceName": "Small Business Trends",
-      "publishedAt": "2026-12-26T19:52:00.000Z",
-      "summary": "Microsoft’s GPT-Ada model brings advanced reasoning, multimodal analysis, and complex problem-solving to Microsoft Foundry, with potential benefits and considerations for small businesses.",
+      "publishedAt": "2026-12-27T11:16:00.000Z",
+      "summary": "OpenAI’s Intelligent UI lets ChatGPT create interactive answers, charts and simple tools. Learn how small businesses could use the feature—and what to check before relying on it.",
       "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
       "actions": [
         "Background reading — no action needed today, but worth knowing."
@@ -74,14 +45,14 @@
       "category": "strategy",
       "tags": [
         "small business",
-        "launch"
+        "case study"
       ],
-      "score": 45,
+      "score": 41,
       "breakdown": {
         "relevance": 24,
-        "actionability": 18,
+        "actionability": 9,
         "noise": 0,
-        "freshness": 13,
+        "freshness": 15,
         "sourceWeight": 1.2
       },
       "enriched": false
@@ -102,12 +73,12 @@
       "tags": [
         "privacy"
       ],
-      "score": 28,
+      "score": 26,
       "breakdown": {
         "relevance": 12,
         "actionability": 0,
         "noise": 0,
-        "freshness": 18,
+        "freshness": 15,
         "sourceWeight": 1.2
       },
       "enriched": false
@@ -186,8 +157,8 @@
     "fetched": 1767,
     "onTopic": 7,
     "deduped": 7,
-    "scored": 4,
-    "published": 4,
+    "scored": 3,
+    "published": 3,
     "enriched": false
   }
 }
