@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-27T11:05:57.628Z",
+  "headline": "4 stories worth your time — mostly strategy & trends. Start with: OpenAI Launches ChatGPT Marketing Plugin to Connect Campaign Tools and Data",
+  "items": [
+    {
+      "id": "22222de9993a",
+      "title": "OpenAI Launches ChatGPT Marketing Plugin to Connect Campaign Tools and Data",
+      "url": "https://smallbiztrends.com/openai-launches-chatgpt-marketing-plugin-to-connect-campaign-tools-and-data",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-26T20:14:00.000Z",
+      "summary": "OpenAI’s ChatGPT for Marketing plugin connects campaign tools and company materials to help small businesses research, plan, create and measure campaigns—with setup, permissions and data quality to consider.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Confirm it connects to the tools you already run; an unconnected tool becomes shelfware."
+      ],
+      "category": "strategy",
+      "tags": [
+        "integration",
+        "ads",
+        "small business",
+        "launch"
+      ],
+      "score": 70,
+      "breakdown": {
+        "relevance": 79,
+        "actionability": 18,
+        "noise": 0,
+        "freshness": 13,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
+    {
+      "id": "461ee3215068",
+      "title": "Oracle Charts Path to $225 Billion Revenue with Accelerated Growth Strategy",
+      "url": "https://smallbiztrends.com/oracle-charts-path-to-225-billion-revenue-with-accelerated-growth-strategy",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-27T09:50:00.000Z",
+      "summary": "Oracle targets $225 billion in revenue by 2030, expanding cloud and AI services that could help small businesses improve efficiency, automate tasks, and make data-driven decisions.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Pick the single most repetitive task in your week and see whether this covers it end to end."
+      ],
+      "category": "strategy",
+      "tags": [
+        "small business",
+        "automation"
+      ],
+      "score": 47,
+      "breakdown": {
+        "relevance": 40,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 17,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
+    {
+      "id": "6e67bea65e7e",
+      "title": "Microsoft Unveils GPT-Ada: A New AI Model for Complex Problem Solving",
+      "url": "https://smallbiztrends.com/microsoft-unveils-gpt-ada-a-new-ai-model-for-complex-problem-solving",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-26T19:52:00.000Z",
+      "summary": "Microsoft’s GPT-Ada model brings advanced reasoning, multimodal analysis, and complex problem-solving to Microsoft Foundry, with potential benefits and considerations for small businesses.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Background reading — no action needed today, but worth knowing."
+      ],
+      "category": "strategy",
+      "tags": [
+        "small business",
+        "launch"
+      ],
+      "score": 45,
+      "breakdown": {
+        "relevance": 24,
+        "actionability": 18,
+        "noise": 0,
+        "freshness": 13,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
+    {
+      "id": "a911a14896b7",
+      "title": "Meta Brings $299 Muse Charm AI Device to Its Lab Stores",
+      "url": "https://smallbiztrends.com/meta-brings-299-muse-charm-ai-device-to-its-lab-stores",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-27T10:37:00.000Z",
+      "summary": "Meta’s $299 Muse Charm handheld AI device lets users send voice or visual requests to its Muse assistant, but business integrations, privacy details and post-trial wireless costs remain unclear.",
+      "whyItMatters": "An obligation, not an opportunity. Small businesses get caught out here because nobody is watching the rules full time.",
+      "actions": [
+        "Check what customer data you are currently passing to AI tools, and under what terms."
+      ],
+      "category": "rules",
+      "tags": [
+        "privacy"
+      ],
+      "score": 28,
+      "breakdown": {
+        "relevance": 12,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 18,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "ok": true,
+      "itemCount": 20
+    },
+    {
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "ok": true,
+      "itemCount": 10
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "sourceName": "VentureBeat AI",
+      "ok": false,
+      "itemCount": 0,
+      "error": "HTTP 429"
+    },
+    {
+      "sourceId": "arstechnica-ai",
+      "sourceName": "Ars Technica AI",
+      "ok": true,
+      "itemCount": 20
+    },
+    {
+      "sourceId": "openai-blog",
+      "sourceName": "OpenAI",
+      "ok": true,
+      "itemCount": 1492
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI",
+      "ok": true,
+      "itemCount": 20
+    },
+    {
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "sourceId": "zapier-blog",
+      "sourceName": "Zapier Blog",
+      "ok": true,
+      "itemCount": 25
+    },
+    {
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "ok": true,
+      "itemCount": 10
+    },
+    {
+      "sourceId": "ben-evans",
+      "sourceName": "Benedict Evans",
+      "ok": true,
+      "itemCount": 20
+    },
+    {
+      "sourceId": "ai-business",
+      "sourceName": "AI Business",
+      "ok": true,
+      "itemCount": 50
+    }
+  ],
+  "stats": {
+    "fetched": 1767,
+    "onTopic": 7,
+    "deduped": 7,
+    "scored": 4,
+    "published": 4,
+    "enriched": false
+  }
+}
