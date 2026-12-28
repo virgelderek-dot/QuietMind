@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-28T23:19:52.340Z",
+  "headline": "1 story worth your time — mostly strategy & trends. Start with: Dropbox and ChatGPT Team Up to Enhance Campaign Planning with AI Insights",
+  "items": [
+    {
+      "id": "d1a82800180f",
+      "title": "Dropbox and ChatGPT Team Up to Enhance Campaign Planning with AI Insights",
+      "url": "https://smallbiztrends.com/dropbox-and-chatgpt-team-up-to-enhance-campaign-planning-with-ai-insights",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-28T14:42:00.000Z",
+      "summary": "Dropbox and ChatGPT help small businesses plan smarter marketing campaigns by turning past campaign insights into ideas, collaborative reviews, and channel-ready content.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Background reading — no action needed today, but worth knowing."
+      ],
+      "category": "strategy",
+      "tags": [
+        "ads",
+        "small business"
+      ],
+      "score": 51,
+      "breakdown": {
+        "relevance": 50,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 15,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    }
+  ],
+  "sources": [
+    {
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "ok": true,
+      "itemCount": 20
+    },
+    {
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "ok": true,
+      "itemCount": 10
+    },
+    {
+      "sourceId": "venturebeat-ai",
+      "sourceName": "VentureBeat AI",
+      "ok": false,
+      "itemCount": 0,
+      "error": "HTTP 429"
+    },
+    {
+      "sourceId": "arstechnica-ai",
+      "sourceName": "Ars Technica AI",
+      "ok": true,
+      "itemCount": 20
+    },
+    {
+      "sourceId": "openai-blog",
+      "sourceName": "OpenAI",
+      "ok": true,
+      "itemCount": 1492
+    },
+    {
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI",
+      "ok": true,
+      "itemCount": 20
+    },
+    {
+      "sourceId": "huggingface-blog",
+      "sourceName": "Hugging Face",
+      "ok": true,
+      "itemCount": 100
+    },
+    {
+      "sourceId": "zapier-blog",
+      "sourceName": "Zapier Blog",
+      "ok": true,
+      "itemCount": 25
+    },
+    {
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "ok": true,
+      "itemCount": 10
+    },
+    {
+      "sourceId": "ben-evans",
+      "sourceName": "Benedict Evans",
+      "ok": true,
+      "itemCount": 20
+    },
+    {
+      "sourceId": "ai-business",
+      "sourceName": "AI Business",
+      "ok": true,
+      "itemCount": 50
+    }
+  ],
+  "stats": {
+    "fetched": 1767,
+    "onTopic": 13,
+    "deduped": 13,
+    "scored": 1,
+    "published": 1,
+    "enriched": false
+  }
+}
