@@ -1,58 +1,165 @@
 {
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T12:24:21.614Z",
-  "headline": "2 stories worth your time — mostly strategy & trends. Start with: Dropbox and ChatGPT Team Up to Enhance Campaign Planning with AI Insights",
+  "generatedAt": "2026-12-29T20:45:14.598Z",
+  "headline": "6 stories worth your time — mostly automate your ops. Start with: AI will get cheaper to use, and pricier to build, in 2027",
   "items": [
     {
-      "id": "d1a82800180f",
-      "title": "Dropbox and ChatGPT Team Up to Enhance Campaign Planning with AI Insights",
-      "url": "https://smallbiztrends.com/dropbox-and-chatgpt-team-up-to-enhance-campaign-planning-with-ai-insights",
+      "id": "6f15d55e0362",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "whyItMatters": "This moves your cost base. Even small per-seat changes compound when you are paying out of revenue rather than a budget line.",
+      "actions": [
+        "Compare against what you currently pay for the same job and reprice if the gap is material."
+      ],
+      "category": "pricing",
+      "tags": [
+        "price cut",
+        "pricing"
+      ],
+      "score": 52,
+      "breakdown": {
+        "relevance": 64,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 16,
+        "sourceWeight": 1
+      },
+      "enriched": false
+    },
+    {
+      "id": "aae17035f69c",
+      "title": "Gusto Launches AI Connector to Simplify LLC Formation for Entrepreneurs",
+      "url": "https://smallbiztrends.com/gusto-launches-ai-connector-to-simplify-llc-formation-for-entrepreneurs",
       "sourceId": "smallbiztrends",
       "sourceName": "Small Business Trends",
-      "publishedAt": "2026-12-28T14:42:00.000Z",
-      "summary": "Dropbox and ChatGPT help small businesses plan smarter marketing campaigns by turning past campaign insights into ideas, collaborative reviews, and channel-ready content.",
-      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "publishedAt": "2026-12-29T14:52:00.000Z",
+      "summary": "Gusto’s new AI connector lets entrepreneurs form an LLC in any U.S. state and apply for an EIN through ChatGPT or Claude, simplifying business setup.",
+      "whyItMatters": "This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
       "actions": [
-        "Background reading — no action needed today, but worth knowing."
+        "Confirm it connects to the tools you already run; an unconnected tool becomes shelfware."
       ],
-      "category": "strategy",
+      "category": "automation",
       "tags": [
-        "ads",
-        "small business"
+        "integration",
+        "launch"
       ],
       "score": 49,
       "breakdown": {
-        "relevance": 50,
-        "actionability": 0,
+        "relevance": 29,
+        "actionability": 18,
         "noise": 0,
-        "freshness": 11,
+        "freshness": 16,
         "sourceWeight": 1.2
       },
       "enriched": false
     },
     {
-      "id": "711573dcb633",
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "id": "0c742d8bacd1",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
       "sourceId": "verge-ai",
       "sourceName": "The Verge AI",
-      "publishedAt": "2026-12-29T11:11:29.000Z",
-      "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was…",
-      "whyItMatters": "A tool you could evaluate without a procurement process — the question is whether it removes a task you currently do by hand.",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.",
+      "whyItMatters": "An obligation, not an opportunity. Small businesses get caught out here because nobody is watching the rules full time.",
       "actions": [
-        "Skim it, then decide in one minute whether it changes anything you do this week."
+        "Note the compliance date and check whether your business size is in scope.",
+        "Practical walkthrough — read it once and decide, rather than bookmarking it."
       ],
-      "category": "tools",
+      "category": "rules",
       "tags": [
-        "app"
+        "regulation",
+        "how-to"
       ],
-      "score": 22,
+      "score": 27,
       "breakdown": {
-        "relevance": 9,
+        "relevance": 14,
+        "actionability": 22,
+        "noise": -20,
+        "freshness": 15,
+        "sourceWeight": 1.05
+      },
+      "enriched": false
+    },
+    {
+      "id": "6577ca1e06b8",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?",
+      "whyItMatters": "This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
+      "actions": [
+        "Draft answers for your ten most common customer questions and test the quality on those."
+      ],
+      "category": "automation",
+      "tags": [
+        "support"
+      ],
+      "score": 26,
+      "breakdown": {
+        "relevance": 16,
         "actionability": 0,
         "noise": 0,
-        "freshness": 18,
+        "freshness": 15,
         "sourceWeight": 1.05
+      },
+      "enriched": false
+    },
+    {
+      "id": "91e4d69ff76f",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "publishedAt": "2026-12-29T13:57:14.000Z",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week.",
+      "whyItMatters": "An obligation, not an opportunity. Small businesses get caught out here because nobody is watching the rules full time.",
+      "actions": [
+        "Check what customer data you are currently passing to AI tools, and under what terms."
+      ],
+      "category": "rules",
+      "tags": [
+        "privacy"
+      ],
+      "score": 23,
+      "breakdown": {
+        "relevance": 12,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 15,
+        "sourceWeight": 1.05
+      },
+      "enriched": false
+    },
+    {
+      "id": "0a64d9598dfb",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
+      "sourceId": "google-ai-blog",
+      "sourceName": "Google AI",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "whyItMatters": "Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Background reading — no action needed today, but worth knowing."
+      ],
+      "category": "strategy",
+      "tags": [
+        "launch"
+      ],
+      "score": 23,
+      "breakdown": {
+        "relevance": 0,
+        "actionability": 11,
+        "noise": 0,
+        "freshness": 16,
+        "sourceWeight": 1.1
       },
       "enriched": false
     }
@@ -128,10 +235,10 @@
   ],
   "stats": {
     "fetched": 1767,
-    "onTopic": 13,
-    "deduped": 13,
-    "scored": 2,
-    "published": 2,
+    "onTopic": 18,
+    "deduped": 18,
+    "scored": 6,
+    "published": 6,
     "enriched": false
   }
 }
