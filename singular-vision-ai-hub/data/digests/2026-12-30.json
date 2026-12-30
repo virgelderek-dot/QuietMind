@@ -1,7 +1,7 @@
 {
   "date": "2026-12-30",
-  "generatedAt": "2026-12-30T11:47:47.681Z",
-  "headline": "4 stories worth your time — mostly pricing & access. Start with: AI will get cheaper to use, and pricier to build, in 2027",
+  "generatedAt": "2026-12-30T20:12:10.614Z",
+  "headline": "7 stories worth your time — mostly strategy & trends. Start with: AI will get cheaper to use, and pricier to build, in 2027",
   "items": [
     {
       "id": "6f15d55e0362",
@@ -20,12 +20,64 @@
         "price cut",
         "pricing"
       ],
-      "score": 50,
+      "score": 49,
       "breakdown": {
         "relevance": 64,
         "actionability": 0,
         "noise": 0,
-        "freshness": 11,
+        "freshness": 9,
+        "sourceWeight": 1
+      },
+      "enriched": false
+    },
+    {
+      "id": "4309172de738",
+      "title": "90% of Small Businesses Plan to Use AI This Holiday Season",
+      "url": "https://smallbiztrends.com/90-of-small-businesses-plan-to-use-ai-this-holiday-season",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-30T12:21:00.000Z",
+      "summary": "American Express’ 2026 study finds 90% of surveyed small-business owners plan to use AI this holiday season, while highlighting ways to turn seasonal shoppers into repeat customers.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Background reading — no action needed today, but worth knowing."
+      ],
+      "category": "strategy",
+      "tags": [
+        "small business"
+      ],
+      "score": 37,
+      "breakdown": {
+        "relevance": 38,
+        "actionability": 0,
+        "noise": -14,
+        "freshness": 15,
+        "sourceWeight": 1.2
+      },
+      "enriched": false
+    },
+    {
+      "id": "d415fc49f808",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "publishedAt": "2026-12-30T15:27:00.000Z",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "whyItMatters": "Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Practical walkthrough — read it once and decide, rather than bookmarking it."
+      ],
+      "category": "strategy",
+      "tags": [
+        "how-to"
+      ],
+      "score": 30,
+      "breakdown": {
+        "relevance": 0,
+        "actionability": 22,
+        "noise": 0,
+        "freshness": 16,
         "sourceWeight": 1
       },
       "enriched": false
@@ -46,12 +98,64 @@
       "tags": [
         "launch"
       ],
-      "score": 29,
+      "score": 26,
       "breakdown": {
         "relevance": 0,
         "actionability": 18,
         "noise": 0,
-        "freshness": 18,
+        "freshness": 15,
+        "sourceWeight": 1.05
+      },
+      "enriched": false
+    },
+    {
+      "id": "8914a7e81871",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.",
+      "whyItMatters": "An obligation, not an opportunity. Small businesses get caught out here because nobody is watching the rules full time.",
+      "actions": [
+        "Review anything you have already published that this would now cover."
+      ],
+      "category": "rules",
+      "tags": [
+        "disclosure"
+      ],
+      "score": 23,
+      "breakdown": {
+        "relevance": 13,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 15,
+        "sourceWeight": 1.05
+      },
+      "enriched": false
+    },
+    {
+      "id": "cbb9f8e25f6f",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+      "whyItMatters": "Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Background reading — no action needed today, but worth knowing."
+      ],
+      "category": "strategy",
+      "tags": [
+        "service business"
+      ],
+      "score": 22,
+      "breakdown": {
+        "relevance": 10,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 16,
         "sourceWeight": 1.05
       },
       "enriched": false
@@ -74,38 +178,12 @@
         "regulation",
         "how-to"
       ],
-      "score": 23,
+      "score": 22,
       "breakdown": {
         "relevance": 14,
         "actionability": 22,
         "noise": -20,
-        "freshness": 11,
-        "sourceWeight": 1.05
-      },
-      "enriched": false
-    },
-    {
-      "id": "6577ca1e06b8",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "sourceId": "verge-ai",
-      "sourceName": "The Verge AI",
-      "publishedAt": "2026-12-29T13:00:00.000Z",
-      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot?",
-      "whyItMatters": "This is back-office time. Anything here competes directly with hours you are personally spending on admin.",
-      "actions": [
-        "Draft answers for your ten most common customer questions and test the quality on those."
-      ],
-      "category": "automation",
-      "tags": [
-        "support"
-      ],
-      "score": 22,
-      "breakdown": {
-        "relevance": 16,
-        "actionability": 0,
-        "noise": 0,
-        "freshness": 11,
+        "freshness": 9,
         "sourceWeight": 1.05
       },
       "enriched": false
@@ -184,8 +262,8 @@
     "fetched": 1767,
     "onTopic": 21,
     "deduped": 21,
-    "scored": 4,
-    "published": 4,
+    "scored": 7,
+    "published": 7,
     "enriched": false
   }
 }
