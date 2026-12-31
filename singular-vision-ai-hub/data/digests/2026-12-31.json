@@ -1,32 +1,32 @@
 {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T12:12:52.247Z",
-  "headline": "3 stories worth your time — mostly strategy & trends. Start with: AI will get cheaper to use, and pricier to build, in 2027",
+  "generatedAt": "2026-12-31T20:30:04.501Z",
+  "headline": "4 stories worth your time — mostly strategy & trends. Start with: Amex Survey: 83% Say AI Is Making Scams Harder to Spot",
   "items": [
     {
-      "id": "6f15d55e0362",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "publishedAt": "2026-12-29T15:45:00.000Z",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "whyItMatters": "This moves your cost base. Even small per-seat changes compound when you are paying out of revenue rather than a budget line.",
+      "id": "e59e96b33224",
+      "title": "Amex Survey: 83% Say AI Is Making Scams Harder to Spot",
+      "url": "https://smallbiztrends.com/amex-survey-83-say-ai-is-making-scams-harder-to-spot",
+      "sourceId": "smallbiztrends",
+      "sourceName": "Small Business Trends",
+      "publishedAt": "2026-12-31T16:01:00.000Z",
+      "summary": "An Amex survey finds 83% say AI makes scams harder to spot. Learn how small businesses can verify urgent requests and strengthen fraud safeguards.",
+      "whyItMatters": "Written for your side of the market rather than for enterprise buyers. An obligation, not an opportunity. Small businesses get caught out here because nobody is watching the rules full time.",
       "actions": [
-        "Compare against what you currently pay for the same job and reprice if the gap is material."
+        "Brief anyone who can authorise a payment or a password reset on your behalf."
       ],
-      "category": "pricing",
+      "category": "rules",
       "tags": [
-        "price cut",
-        "pricing"
+        "fraud risk",
+        "small business"
       ],
-      "score": 47,
+      "score": 54,
       "breakdown": {
-        "relevance": 64,
+        "relevance": 55,
         "actionability": 0,
         "noise": 0,
-        "freshness": 6,
-        "sourceWeight": 1
+        "freshness": 16,
+        "sourceWeight": 1.2
       },
       "enriched": false
     },
@@ -46,12 +46,38 @@
       "tags": [
         "how-to"
       ],
-      "score": 26,
+      "score": 25,
       "breakdown": {
         "relevance": 0,
         "actionability": 22,
         "noise": 0,
-        "freshness": 11,
+        "freshness": 9,
+        "sourceWeight": 1
+      },
+      "enriched": false
+    },
+    {
+      "id": "41d836294ae9",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+      "sourceId": "techcrunch-ai",
+      "sourceName": "TechCrunch AI",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "whyItMatters": "Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "actions": [
+        "Background reading — no action needed today, but worth knowing."
+      ],
+      "category": "strategy",
+      "tags": [
+        "launch"
+      ],
+      "score": 23,
+      "breakdown": {
+        "relevance": 0,
+        "actionability": 11,
+        "noise": 0,
+        "freshness": 17,
         "sourceWeight": 1
       },
       "enriched": false
@@ -72,12 +98,12 @@
       "tags": [
         "launch"
       ],
-      "score": 23,
+      "score": 22,
       "breakdown": {
         "relevance": 0,
         "actionability": 18,
         "noise": 0,
-        "freshness": 10,
+        "freshness": 8,
         "sourceWeight": 1.05
       },
       "enriched": false
@@ -154,10 +180,10 @@
   ],
   "stats": {
     "fetched": 1767,
-    "onTopic": 16,
-    "deduped": 16,
-    "scored": 3,
-    "published": 3,
+    "onTopic": 13,
+    "deduped": 13,
+    "scored": 4,
+    "published": 4,
     "enriched": false
   }
 }
