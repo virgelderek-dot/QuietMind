@@ -1,31 +1,59 @@
 {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01T12:42:04.525Z",
-  "headline": "1 story worth your time — mostly strategy & trends. Start with: How to get the AI pop-ups in your Google Docs to go away",
+  "generatedAt": "2027-01-01T20:50:00.081Z",
+  "headline": "2 stories worth your time — mostly marketing & content. Start with: Meet the new tech laws of 2027",
   "items": [
     {
-      "id": "d415fc49f808",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
-      "sourceId": "techcrunch-ai",
-      "sourceName": "TechCrunch AI",
-      "publishedAt": "2026-12-30T15:27:00.000Z",
-      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "whyItMatters": "Context rather than a task. Useful for deciding what to commit to next quarter and what to ignore.",
+      "id": "c6fd94d5401c",
+      "title": "Meet the new tech laws of 2027",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "publishedAt": "2027-01-01T13:00:00.000Z",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more.",
+      "whyItMatters": "Distribution work. Judge it by whether it gets you in front of more of the right people for the same effort.",
       "actions": [
-        "Practical walkthrough — read it once and decide, rather than bookmarking it."
+        "Use it to increase output on a channel that already converts — not to open a new one.",
+        "Brief anyone who can authorise a payment or a password reset on your behalf."
       ],
-      "category": "strategy",
+      "category": "marketing",
       "tags": [
-        "how-to"
+        "social",
+        "fraud risk"
       ],
-      "score": 23,
+      "score": 31,
       "breakdown": {
-        "relevance": 0,
-        "actionability": 22,
+        "relevance": 24,
+        "actionability": 0,
         "noise": 0,
-        "freshness": 6,
-        "sourceWeight": 1
+        "freshness": 15,
+        "sourceWeight": 1.05
+      },
+      "enriched": false
+    },
+    {
+      "id": "953292800cf8",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "sourceId": "verge-ai",
+      "sourceName": "The Verge AI",
+      "publishedAt": "2027-01-01T16:56:47.000Z",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+      "whyItMatters": "An obligation, not an opportunity. Small businesses get caught out here because nobody is watching the rules full time.",
+      "actions": [
+        "Brief anyone who can authorise a payment or a password reset on your behalf."
+      ],
+      "category": "rules",
+      "tags": [
+        "fraud risk"
+      ],
+      "score": 24,
+      "breakdown": {
+        "relevance": 12,
+        "actionability": 0,
+        "noise": 0,
+        "freshness": 16,
+        "sourceWeight": 1.05
       },
       "enriched": false
     }
@@ -103,8 +131,8 @@
     "fetched": 1767,
     "onTopic": 6,
     "deduped": 6,
-    "scored": 1,
-    "published": 1,
+    "scored": 2,
+    "published": 2,
     "enriched": false
   }
 }
